@@ -22,7 +22,7 @@ const renderInlineFormatting = (text: string): ReactNode[] => {
             parts.push(
                 <code
                     key={`code-${match.index}`}
-                    className="rounded bg-third/20 px-1.5 py-0.5 font-mono text-sm"
+                    className="rounded px-1.5 py-0.5 font-mono text-sm"
                 >
                     {codeContent}
                 </code>
@@ -72,7 +72,7 @@ export const renderWithCode = (text: string): ReactNode[] => {
             parts.push(
                 <code
                     key={`code-${match.index}`}
-                    className="rounded bg-third/20 px-1.5 py-0.5 font-mono text-sm"
+                    className="rounded px-1.5 py-0.5 font-mono text-sm"
                 >
                     {codeContent}
                 </code>
@@ -95,7 +95,7 @@ export const renderWithCode = (text: string): ReactNode[] => {
                         href={linkUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-secondary underline hover:text-secondary/80"
+                        className="underline"
                     >
                         {renderInlineFormatting(linkText)}
                     </a>

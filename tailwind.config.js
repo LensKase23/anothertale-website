@@ -15,12 +15,6 @@ module.exports = {
             fontFamily: {
                 sans: "var(--font-poppins)"
             },
-            colors: {
-                primary: "#FFF3D1",
-                secondary: "#8D2023",
-                third: "#414045",
-                fourth: "#704700"
-            },
             borderWidth: {
                 1: "1px"
             }
