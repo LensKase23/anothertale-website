@@ -1,4 +1,5 @@
 import Head from "next/head";
+import Image from "next/image";
 
 type FocusVisual = "character" | "cinematic" | "models";
 
@@ -30,6 +31,21 @@ const focusAreas: FocusArea[] = [
         description:
             "Membuat karakter dan aset bergaya Minecraft dengan Modelbench.",
         visual: "models"
+    }
+];
+
+const characters = [
+    {
+        name: "Miotro",
+        image: "https://f2.toyhou.se/file/f2-toyhou-se/images/105286145_Xs5FF9qvh7zpgRB.png"
+    },
+    {
+        name: "Valt",
+        image: "https://f2.toyhou.se/file/f2-toyhou-se/images/105286117_NaGqHH1Dm23SvWA.png"
+    },
+    {
+        name: "Jessica",
+        image: "https://f2.toyhou.se/file/f2-toyhou-se/images/105286184_mdsdw2kcrWwzscz.png"
     }
 ];
 
@@ -123,6 +139,12 @@ export default function HomePage() {
                             href="#tools"
                         >
                             Peralatan
+                        </a>
+                        <a
+                            className="text-[#a1a8bc] no-underline transition hover:text-[#a89bff]"
+                            href="#karakter"
+                        >
+                            Karakter
                         </a>
                         <a
                             className="rounded-full border border-white/20 px-4 py-2 text-white transition hover:border-[#a89bff] hover:text-[#a89bff]"
@@ -290,12 +312,66 @@ export default function HomePage() {
                 </section>
 
                 <section
+                    className="mx-auto max-w-6xl border-t border-white/10 px-5 py-16 md:px-8 md:py-20"
+                    id="karakter"
+                >
+                    <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+                        <div>
+                            <p className="mb-4 text-[10px] font-semibold tracking-[0.15em] text-[#a1a8bc]">
+                                <span className="text-[#a89bff]">03</span> / GALERI KARAKTER
+                            </p>
+                            <h2 className="text-3xl font-medium tracking-[-0.06em] md:text-5xl">
+                                Kenalan dengan karakterku.
+                            </h2>
+                        </div>
+                        <a
+                            className="w-fit rounded-full border border-[#a89bff]/40 px-4 py-2 text-xs text-[#d2ceff] no-underline transition hover:border-[#a89bff] hover:bg-[#a89bff]/10"
+                            href="https://toyhou.se/LensKase23/characters"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            Lihat semua karakter <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                    <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+                        {characters.map(character => (
+                            <a
+                                className="group overflow-hidden rounded-lg border border-white/10 bg-[#11192b] no-underline transition hover:-translate-y-1 hover:border-[#a89bff]/50"
+                                href="https://toyhou.se/LensKase23/characters"
+                                target="_blank"
+                                rel="noreferrer"
+                                key={character.name}
+                            >
+                                <div className="relative aspect-square overflow-hidden bg-[radial-gradient(ellipse_at_50%_35%,rgba(119,119,204,0.2),transparent_65%)]">
+                                    <Image
+                                        src={character.image}
+                                        alt={`${character.name}, karakter original LensKase 23`}
+                                        fill
+                                        sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 33vw"
+                                        unoptimized
+                                        className="object-contain p-5 transition duration-300 group-hover:scale-105"
+                                    />
+                                </div>
+                                <div className="flex items-center justify-between border-t border-white/10 px-5 py-4">
+                                    <h3 className="m-0 text-base font-medium text-white">
+                                        {character.name}
+                                    </h3>
+                                    <span className="text-sm text-[#a89bff]" aria-hidden="true">
+                                        ↗
+                                    </span>
+                                </div>
+                            </a>
+                        ))}
+                    </div>
+                </section>
+
+                <section
                     className="mx-auto grid max-w-6xl gap-8 border-t border-white/10 px-5 py-16 md:grid-cols-[0.8fr_1.2fr] md:gap-16 md:px-8 md:py-20"
                     id="tools"
                 >
                     <div>
                         <p className="mb-4 text-[10px] font-semibold tracking-[0.15em] text-[#a1a8bc]">
-                            <span className="text-[#a89bff]">03</span> / PERALATAN
+                            <span className="text-[#a89bff]">04</span> / PERALATAN
                         </p>
                         <h2 className="text-3xl font-medium leading-tight tracking-[-0.06em] md:text-4xl">
                             Dibangun dengan alat yang tepat.
@@ -351,7 +427,7 @@ export default function HomePage() {
                     <div className="flex flex-col justify-between gap-8 rounded-lg border border-[#a89bff]/25 bg-[radial-gradient(ellipse_at_82%_16%,rgba(119,119,204,0.18),transparent_24rem)] bg-[#11192b] p-6 sm:flex-row sm:items-end sm:p-10">
                         <div>
                             <p className="mb-4 text-[10px] font-semibold tracking-[0.15em] text-[#a1a8bc]">
-                                <span className="text-[#a89bff]">04</span> / MULAI CERITA
+                                <span className="text-[#a89bff]">05</span> / MULAI CERITA
                             </p>
                             <h2 className="text-3xl font-medium leading-tight tracking-[-0.06em] md:text-5xl">
                                 Punya ide yang
