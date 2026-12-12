@@ -365,6 +365,14 @@ export default function HomePage() {
                         <div className="flex min-w-36 flex-col gap-3">
                             <a
                                 className="flex justify-between border-b border-white/20 pb-2 text-xs text-white no-underline"
+                                href="https://toyhou.se/LensKase23/characters"
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                Karakter <span className="text-[#a89bff]">↗</span>
+                            </a>
+                            <a
+                                className="flex justify-between border-b border-white/20 pb-2 text-xs text-white no-underline"
                                 href="https://www.youtube.com/LensKase23"
                                 target="_blank"
                                 rel="noreferrer"
