@@ -106,13 +106,22 @@ export default function HomePage() {
                         aria-label="Navigasi utama"
                         className="hidden items-center gap-8 text-xs text-[#9da99f] sm:flex"
                     >
-                        <a className="transition hover:text-[#c4f36b]" href="#karya">
+                        <a
+                            className="text-[#9da99f] no-underline transition hover:text-[#c4f36b]"
+                            href="#karya"
+                        >
                             Fokus
                         </a>
-                        <a className="transition hover:text-[#c4f36b]" href="#tentang">
+                        <a
+                            className="text-[#9da99f] no-underline transition hover:text-[#c4f36b]"
+                            href="#tentang"
+                        >
                             Tentang
                         </a>
-                        <a className="transition hover:text-[#c4f36b]" href="#tools">
+                        <a
+                            className="text-[#9da99f] no-underline transition hover:text-[#c4f36b]"
+                            href="#tools"
+                        >
                             Peralatan
                         </a>
                         <a
@@ -130,7 +139,7 @@ export default function HomePage() {
                             <span className="h-2 w-2 rounded-full bg-[#c4f36b] shadow-[0_0_14px_#c4f36b]" />
                             Animator 3D Minecraft
                         </p>
-                        <h1 className="mb-5 text-5xl font-semibold leading-[0.98] tracking-[-0.07em] md:text-7xl">
+                        <h1 className="mb-5 text-5xl font-semibold leading-[0.98] tracking-[-0.07em] md:text-6xl">
                             Cerita blok.
                             <br />
                             <span className="text-[#c4f36b]">Gerakan hidup.</span>
