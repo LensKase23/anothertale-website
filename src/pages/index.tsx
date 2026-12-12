@@ -37,15 +37,15 @@ const focusAreas: FocusArea[] = [
 const characters = [
     {
         name: "Miotro",
-        image: "https://f2.toyhou.se/file/f2-toyhou-se/images/105286145_Xs5FF9qvh7zpgRB.png"
+        image: "/images/characters/miotro.png"
     },
     {
         name: "Valt",
-        image: "https://f2.toyhou.se/file/f2-toyhou-se/images/105286117_NaGqHH1Dm23SvWA.png"
+        image: "/images/characters/valt.png"
     },
     {
         name: "Jessica",
-        image: "https://f2.toyhou.se/file/f2-toyhou-se/images/105286184_mdsdw2kcrWwzscz.png"
+        image: "/images/characters/jessica.png"
     }
 ];
 
