@@ -4,7 +4,7 @@ export default function MyDocument() {
     return (
         <Html
             className="overflow-x-hidden overflow-y-scroll scroll-smooth"
-            lang="en"
+            lang="id"
         >
             <Head />
             <body>
